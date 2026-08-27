@@ -5,6 +5,8 @@ import { Dashboard } from "./pages/Dashboard";
 import { Items } from "./pages/Items";
 import { Sales } from "./pages/Sales";
 import { Register } from "./pages/Register";
+import { Searchtxt } from "./pages/Searchtxt";
+import { Contactus } from "./pages/Contactus";
 import { PrivateRoute } from "./components/PrivateRoute";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -41,6 +43,8 @@ const App = () => {
               </PrivateRoute>
             }
           />
+          <Route path="/search" element={<PrivateRoute><Searchtxt /></PrivateRoute>} />
+          <Route path="/contact" element={<PrivateRoute><Contactus /></PrivateRoute>} />
         </Routes>
       </Router>
 
